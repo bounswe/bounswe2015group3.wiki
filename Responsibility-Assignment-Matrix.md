@@ -1,0 +1,1 @@
+You can find our responsibility assignment matrix [here](https://docs.google.com/spreadsheets/d/1kbsW5tWz8lV8pSliemlUIbo-35Wu7A24A_Mt7WHhdy0/edit#gid=0)
