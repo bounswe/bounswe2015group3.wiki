@@ -18,7 +18,7 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 #Requirements 
 
 ##1. Functional Requirements 
-  * *1.1 User Requirements*
+  * **1.1 User Requirements**
    * _**1.1.1 Guests**_
     * 1.1.1.1 Guests from Boğaziçi University Computer Engineering department shall be able to register to the system by writing an e-mail address and a password.
     * 1.1.1.2 Guests should be able to  see only introduction provided by the system.
@@ -59,11 +59,11 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
     * 1.3.3.1 Group members should be able to share content related to the interest of the group. The content may be in the form of multimedia files.
     * 1.3.3.2 Group members should be able to invite other member to join the group.
   * **1.4 System Requirements**
-   * 1.4.1 _**Automoderation**_
+   * _**1.4.1 Automoderation**_
     * 1.4.1.1 A person who misuses the system shall be banned such that people who shares inappropriate posts like commercial.
     * 1.4.1.2 System shall defects the ad bots to prevent ads and commercial entries by outside of verified members.
     * 1.4.1.3 Voting system should be able to provide an ability to remove unwanted topics by reporting from users.
-   * 1.4.2  _**Platform Supports**_
+   * _**1.4.2 Platform Supports**_
     * 1.4.2.1 The application shall provide support for android 2.3 or later versions.
     * 1.4.2.2 The website shall provide support for IE 8 or later, Mozilla Firefox, Google Chrome, Opera, and Safari browsers.
    * _**1.4.3 Semantic Tagging and Searching**_
