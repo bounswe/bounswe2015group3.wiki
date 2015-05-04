@@ -7,7 +7,7 @@
   * [Web Mockup](Web Mockup)
   * [Mobile Mockup](Mobile Mockup)
   * [Sequence Diagrams](Sequence Diagrams)
-  * [Class Diagrams](Class Diagrams)
+  * [Class Diagram](Class Diagram)
   * [Test Cases](Test Cases)
 
 **Research**
