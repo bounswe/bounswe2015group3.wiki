@@ -14,7 +14,7 @@ _Implicit Crowdsourcing at play:_
 
 The language learners also help to translate digital text for businesses for other clients.  For example – if say 50 people guess that the word “pelota” in Spanish means “ball” in English then Duolingo assumes that it is correct.  Duolingo has more than 250,000 active language learners – so you can guess the “intelligence” it has acquired through Crowdsourcing.
 
-**Captcha Validation **
+**Captcha Validation**
 
 You are surfing the web and at one of the sites, you entered a captcha validation (where you need to see the picture and key in the letters to prove you are human and not a machine). And you went on with your surfing life.
 
