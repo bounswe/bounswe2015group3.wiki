@@ -10,6 +10,7 @@
   * [Class Diagram](Class Diagram)
   * [Test Cases](Test Cases)
   * [Project Plan](Project Plan)
+  * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
 
 **Research**
   * [Crowdsourcing Applications](Crowdsourcing Applications)
