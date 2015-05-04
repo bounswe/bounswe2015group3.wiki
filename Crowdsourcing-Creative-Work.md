@@ -14,7 +14,7 @@ However, there are some criticism to this topic because of the ambiguity of paym
 
 Arcbazar is the first and largest global marketplace for crowdsourcing architecture projects. Clients who need architectural work post their needs and contestants submit their designs for the project. Despite its success and its popularity among popular media, it is heavily criticized by professional media.
 
-http://i.ytimg.com/vi/RxS7sVtLKgM/hqdefault.jpg
+![](http://i.ytimg.com/vi/RxS7sVtLKgM/hqdefault.jpg)
 
 #References 
 
