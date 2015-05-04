@@ -1,5 +1,3 @@
-##Introduction
-
 Date: 04.03.2015 
 
 Location: ETA A4 
