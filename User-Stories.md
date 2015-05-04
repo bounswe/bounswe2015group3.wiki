@@ -2,7 +2,7 @@
 
 #User Stories 
 
-1. As a senior, I want to create events to connect graduate students to ask some questions and invite my other friends to this event, so that we can share our experiences with each other.
+ 1. As a senior, I want to create events to connect graduate students to ask some questions and invite my other friends to this event, so that we can share our experiences with each other.
  1. As a student, I want to meet up with my friends  before exams by creating events so that we can study together and share our information with each other. 
  1. As a teaching assistant, I need instructors' connection information so that I need to connect to them immediately. 
  1. As a bağlama player, I need to find other people interested in music so that we can form a band.
