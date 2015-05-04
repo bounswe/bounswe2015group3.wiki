@@ -60,18 +60,18 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
     * 1.3.3.2 Group members should be able to invite other member to join the group.
   * **1.4 System Requirements**
    * _**1.4.1 Automoderation**_
-    * 1.4.1.1 A person who misuses the system shall be banned such that people who shares inappropriate posts like commercial.
-    * 1.4.1.2 System shall defects the ad bots to prevent ads and commercial entries by outside of verified members.
-    * 1.4.1.3 Voting system should be able to provide an ability to remove unwanted topics by reporting from users.
+      * 1.4.1.1 A person who misuses the system shall be banned such that people who shares inappropriate posts like commercial.
+      * 1.4.1.2 System shall defects the ad bots to prevent ads and commercial entries by outside of verified members.
+      * 1.4.1.3 Voting system should be able to provide an ability to remove unwanted topics by reporting from users.
    * _**1.4.2 Platform Supports**_
-    * 1.4.2.1 The application shall provide support for android 2.3 or later versions.
-    * 1.4.2.2 The website shall provide support for IE 8 or later, Mozilla Firefox, Google Chrome, Opera, and Safari browsers.
+      * 1.4.2.1 The application shall provide support for android 2.3 or later versions.
+      * 1.4.2.2 The website shall provide support for IE 8 or later, Mozilla Firefox, Google Chrome, Opera, and Safari browsers.
    * _**1.4.3 Semantic Tagging and Searching**_
-    * 1.4.3.1 The system should be able to tag topics and events by many aspects such kind of book, type of event, or creator of content, target group, etc.
-    * 1.4.3.2 The system shall provide search by user name, event name and group name options.
-    * 1.4.3.3 The system shall provide quick and accurate searching function to users to find the closest topics which user want to see by using tags of contents.
-    * 1.4.3.4 The system shall bring on results in case of a search, not only by word matching, but also considering the contextual meaning of the query.
-    * 1.4.3.5 The system shall relate the cases and make recommendations through cases by  bringing on contextually and semantically related cases as recommendations.
+      * 1.4.3.1 The system should be able to tag topics and events by many aspects such kind of book, type of event, or creator of content, target group, etc.
+      * 1.4.3.2 The system shall provide search by user name, event name and group name options.
+      * 1.4.3.3 The system shall provide quick and accurate searching function to users to find the closest topics which user want to see by using tags of contents.
+      * 1.4.3.4 The system shall bring on results in case of a search, not only by word matching, but also considering the contextual meaning of the query.
+      * 1.4.3.5 The system shall relate the cases and make recommendations through cases by  bringing on contextually and semantically related cases as recommendations.
    * _**1.4.4 Notifications**_
       * 1.4.4.1 System should be able to send e-mail to users who followed topics or events about changes. 
       * 1.4.4.2 System should be able to send remote push notifications to Android Users about changes about interested contents.
