@@ -1,1 +1,1 @@
-You can find our project plan [here].(https://github.com/bounswe/bounswe2015group3/blob/master/docs/ProjectPlanning.pdf)
+You can find our project plan [here](https://github.com/bounswe/bounswe2015group3/blob/master/docs/ProjectPlanning.pdf).
