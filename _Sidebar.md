@@ -18,7 +18,7 @@
 **Meetings**
   * [Meeting1](Meeting1)
   * [Meeting2](Meeting2)
-  * [Customer Meeting1](Customer Meeting)
+  * [Customer Meeting1](Customer Meeting1)
   * [Meeting3](Meeting3)
   * [Meeting4](Meeting4)
   * [Customer Meeting2](Customer Meeting2)
