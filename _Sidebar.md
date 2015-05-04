@@ -9,7 +9,7 @@
   * [Sequence Diagrams](Sequence Diagrams)
   * [Class Diagram](Class Diagram)
   * [Test Cases](Test Cases)
-  * [Project Planning](Project Planning)
+  * [Project Plan](Project Plan)
 
 **Research**
   * [Crowdsourcing Applications](Crowdsourcing Applications)
