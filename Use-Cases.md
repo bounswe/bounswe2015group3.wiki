@@ -6,7 +6,7 @@
  * **Name:**Registering to the application
  * **Actors:**Guest (will become member)
  * **Purpose:**To register to the application
- * **Preconditions:*
+ * **Preconditions:**
   1. Actor shall have a valid e-mail address and username which is not registered before.
  * **Steps:**
   1. Guest views the site or the app. 
@@ -18,7 +18,7 @@
   1. Guest shall verify the e-mail address
  * **Postconditions:**
   1. A member account created on the system.
- * *Exceptions:**
+ * **Exceptions:**
   1. E-mail address doesn’t belong to Boğaziçi University and CMPE. 
   1. Password is not strong enough. 
 
@@ -37,7 +37,7 @@
   1. Member will stay in the login page and ‘Forget your e-mail address or passward’ warning will be shown if the credentials are not correct.
 
 # Use Case 3  
- * **Name:*Forgot password
+ * **Name:**Forgot password
  * **Actors:**Members
  * **Purpose:**To create a new password after forgot password
  * **Preconditions:**
@@ -81,7 +81,6 @@
   1. Member will make any changes on his/her profile
   1. System checks whether there is invalid changes and inform the member
   1. Member shall click  “save changes” button  .
-
  * **Postconditions:**
   1. System will update all changes on an member 
 
@@ -97,7 +96,6 @@
   1.	Member will make any changes on these settings
   1.	System checks whether there is invalid changes and inform the member
   1.	Member shall click  “save changes” button  .
-
  * **Postconditions:**
   1. The system checks the privacy settings of a member
   1. According to these settings, profile pages of members will be seen or not  from other people(guests,members or specific people)
@@ -109,12 +107,10 @@
  * **Preconditions:**
   1. There should be a textbox can be used in every pages of site .
   1. There should be a algorithm that performs best performance searches. 
-
  * **Steps:**
   1.	Member or guest enters the word that he/she wants search to “search” textbox
   1.	Member or guest clicks the search button
   1.	Member or guest sees all the results 
-
  * **Postconditions:**
   1. The system should remember what a member searched before to offer him/her more accurate results 
 
@@ -125,7 +121,6 @@
  * **Preconditions:**
   1. Member shall have a registered account.
   1. Member shall log in to the application.
-
  * **Steps:**
   1.	There should be new window pops up after a member clicks the “create a group” button in his/her profile page.
   1.	There should be enough functionality on this window to let the member make all decisions about settings of this group like name, description and privacy of the group.
@@ -142,13 +137,11 @@
  * **Preconditions:**
    1. Member shall log in to the application.
    1. Member shall be admin of the group
-
  * **Steps:**
   1.	Admin of the group shall click the button “update information” of the group page
   1.	The same window in creation of the group page will open again. 
   1.	Admin of the group will update information of the group 
   1.	After the changes, admin shall click the button “Save Changes” 
-
  * **Postconditions:**
   1. The system should update changes on this group and take admin member to the  group page.
   1. The system should make necessary changes in databases about update member of the group
@@ -157,7 +150,7 @@
  * **Name:**Changing privacy settings of a group
  * **Actors:**Members
  * **Purpose:**To set privacy setting of a group
- * **Preconditions:*
+ * **Preconditions:**
   1. Member shall have a registered account.
   1. Member shall log in to the application.
   1. Member shall be a participant of the group.
@@ -386,7 +379,7 @@
   1. Member goes to the event page.
   1. Member writes a comment or attaches files.
   1. Member clicks the post button.
- * **Postconditions:*
+ * **Postconditions:**
   1. Other members are notified.
 
 #Use Case 26
@@ -404,7 +397,7 @@
  * **Postconditions:**
   1. The invited members are notified by the system.
 
-= Use Case 1.27 =
+#Use Case 27
  * **Name:** Deleting an event
  * **Actors:** Members
  * **Purpose:** Deleting an event
