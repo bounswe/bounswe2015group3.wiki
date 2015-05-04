@@ -20,44 +20,44 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
 ##1. Functional Requirements 
   * **1.1 User Requirements**
    * _**1.1.1 Guests**_
-    * 1.1.1.1 Guests from Boğaziçi University Computer Engineering department shall be able to register to the system by writing an e-mail address and a password.
-    * 1.1.1.2 Guests should be able to  see only introduction provided by the system.
+      * 1.1.1.1 Guests from Boğaziçi University Computer Engineering department shall be able to register to the system by writing an e-mail address and a password.
+      * 1.1.1.2 Guests should be able to  see only introduction provided by the system.
    * _**1.1.2 Members**_
-    * 1.1.1.1 There shall be five account types: undergraduate, graduate, alumni, faculty member and staff. 
-    * 1.1.1.2 Members should be able to login to the system via their registered e-mail address and the password.
-    * 1.1.1.3 Members shall have a profile page which includes information, his/her interests, subscribed groups and events etc.
-    * 1.1.1.4 Members should be able to reset their password by an e-mail from the system when they forget their password.
-    * 1.1.1.5 Members should be able to decide privacy settings.
-    * 1.1.1.6 Members should be able to edit their profiles.
-    * 1.1.1.7 Members should be able to change the account type in case of status changes.
-    * 1.1.1.8 Members should be able to create a group or an event.
-    * 1.1.1.9 Members should be able to search an event, a group or a member
+      * 1.1.1.1 There shall be five account types: undergraduate, graduate, alumni, faculty member and staff. 
+      * 1.1.1.2 Members should be able to login to the system via their registered e-mail address and the password.
+      * 1.1.1.3 Members shall have a profile page which includes information, his/her interests, subscribed groups and events etc.
+      * 1.1.1.4 Members should be able to reset their password by an e-mail from the system when they forget their password.
+      * 1.1.1.5 Members should be able to decide privacy settings.
+      * 1.1.1.6 Members should be able to edit their profiles.
+      * 1.1.1.7 Members should be able to change the account type in case of status changes.
+      * 1.1.1.8 Members should be able to create a group or an event.
+      * 1.1.1.9 Members should be able to search an event, a group or a member
   * **1.2 Event Requirements**
-   * 1.2.1 Members should be able to join events with this application
-   * 1.2.2 Members should be able to configure specify privacy settings of events.
-   * 1.2.3 Members should be able to create and edit events by special tool of application.
-   * 1.2.4 System should be able to keep created events as much time as possible.
-   * 1.2.5 Members should be able to see according to their permission.
-   * 1.2.6 People who attend to the event should be able to communicate with other people under the event page.
-   * 1.2.7 Members should be able to share photograph albums and videos of the event.
-   * 1.2.8 Members should be able to see events which they attended on the their  user profile page and the others profile pages if they have permission.
-   * 1.2.9 System shall record all previous events which are created on the group on the event catalogue of the group . 
+     * 1.2.1 Members should be able to join events with this application
+     * 1.2.2 Members should be able to configure specify privacy settings of events.
+     * 1.2.3 Members should be able to create and edit events by special tool of application.
+     * 1.2.4 System should be able to keep created events as much time as possible.
+     * 1.2.5 Members should be able to see according to their permission.
+     * 1.2.6 People who attend to the event should be able to communicate with other people under the event page.
+     * 1.2.7 Members should be able to share photograph albums and videos of the event.
+     * 1.2.8 Members should be able to see events which they attended on the their  user profile page and the others profile pages if they have permission.
+     * 1.2.9 System shall record all previous events which are created on the group on the event catalogue of the group . 
   * **1.3 Group Requirements**
    * _**1.3.1 The Creator**_
-    * 1.3.1.1 The creator should be able to set the name of the group.
-    * 1.3.1.2 The creator should be able to set the privacy options of the group, such as which contents shall be visible to the member who are not in the group.
-    * 1.3.1.3 The creator should be able to decide who may apply to the group, i.e. the groups shall be open or closed for certain member types, or invitation-only. 
-    * 1.3.1.4 The creator should be able to assign a moderator to the group.
-    * 1.3.1.5 The creator should be able to delete the group.
-    * 1.3.1.6 The creator is a moderator of the group.
+      * 1.3.1.1 The creator should be able to set the name of the group.
+      * 1.3.1.2 The creator should be able to set the privacy options of the group, such as which contents shall be visible to the member who are not in the group.
+      * 1.3.1.3 The creator should be able to decide who may apply to the group, i.e. the groups shall be open or closed for certain member types, or invitation-only. 
+      * 1.3.1.4 The creator should be able to assign a moderator to the group.
+      * 1.3.1.5 The creator should be able to delete the group.
+      * 1.3.1.6 The creator is a moderator of the group.
    * _**1.3.2 Moderators**_
-    * 1.3.2.1 Moderators should be able to view and accept the applications made by the member to the group.
-    * 1.3.2.2 Moderators should be able to  warn and remove an ill-behaving member.
-    * 1.3.2.3 Moderators should be able to delete inappropriate or not-related content.
-    * 1.3.2.4 Moderators shall be group members.
+      * 1.3.2.1 Moderators should be able to view and accept the applications made by the member to the group.
+      * 1.3.2.2 Moderators should be able to  warn and remove an ill-behaving member.
+      * 1.3.2.3 Moderators should be able to delete inappropriate or not-related content.
+      * 1.3.2.4 Moderators shall be group members.
    * _**1.3.3 Group Members**_
-    * 1.3.3.1 Group members should be able to share content related to the interest of the group. The content may be in the form of multimedia files.
-    * 1.3.3.2 Group members should be able to invite other member to join the group.
+      * 1.3.3.1 Group members should be able to share content related to the interest of the group. The content may be in the form of multimedia files.
+      * 1.3.3.2 Group members should be able to invite other member to join the group.
   * **1.4 System Requirements**
    * _**1.4.1 Automoderation**_
       * 1.4.1.1 A person who misuses the system shall be banned such that people who shares inappropriate posts like commercial.
