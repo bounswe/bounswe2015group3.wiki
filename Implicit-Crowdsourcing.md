@@ -3,7 +3,7 @@ Implicit crowdsourcing is less obvious type of crowdsourcing because users do no
 
 #Examples of Implicit Crowdsourcing 
 
-*Learning a Language*
+**Learning a Language**
 
 You decide to learn a new language.  You searched on Google and zeroed in on one website. You had a great experience in learning a new language. At the end of it, to your surprise you might as well have contributed in translating 
 digital text for businesses.
@@ -14,7 +14,7 @@ _Implicit Crowdsourcing at play:_
 
 The language learners also help to translate digital text for businesses for other clients.  For example – if say 50 people guess that the word “pelota” in Spanish means “ball” in English then Duolingo assumes that it is correct.  Duolingo has more than 250,000 active language learners – so you can guess the “intelligence” it has acquired through Crowdsourcing.
 
-*Captcha Validation *
+**Captcha Validation **
 
 You are surfing the web and at one of the sites, you entered a captcha validation (where you need to see the picture and key in the letters to prove you are human and not a machine). And you went on with your surfing life.
 
