@@ -3,15 +3,15 @@ _Version1.1_
 ![](http://asmarterplanet.com/mobile-enterprise/files/mobile-application-project-management.png)
 
 #Summary 
-      This project  is about  providing a web and mobile application for only members of the CMPE Community to create and organize content and connect with each other in meaningful ways such as interests, experience, etc. Also System provides the ability to create events and to announce them. By the way this project mainly aims to increase communication among the members of CMPE department in non-academic manners by creating a closed network platform which has many functionalties to ease that.  
+This project  is about  providing a web and mobile application for only members of the CMPE Community to create and organize content and connect with each other in meaningful ways such as interests, experience, etc. Also System provides the ability to create events and to announce them. By the way this project mainly aims to increase communication among the members of CMPE department in non-academic manners by creating a closed network platform which has many functionalties to ease that.  
 
 
 #Background 
-     The aim of this document is explaining the requirements of ‘CMPE Social       Life’ with glossary part, detailed explanations of requirements and references   part.  There are two parts of ‘Requirements’ section; ‘Functional Requirements’   and ‘Non-Functional Requirements’.
+The aim of this document is explaining the requirements of ‘CMPE Social       Life’ with glossary part, detailed explanations of requirements and references   part.  There are two parts of ‘Requirements’ section; ‘Functional Requirements’   and ‘Non-Functional Requirements’.
  
-     Glossary part consists of keywords that are used very much in ‘Requirements’ part and their explanations.  This section is totally for giving prior knowledge about our project.
+Glossary part consists of keywords that are used very much in ‘Requirements’ part and their explanations.  This section is totally for giving prior knowledge about our project.
 
-     Requierements part is divided two main parts. The part of ‘Functional requirements’ covers behavior of system and services the system provides. Basically, there will be topics includes applications  features for users. There are four subtopics in this part: User Requirements, Event Requirements, Group Requirements and System Requirements. The part of ‘Non-Functional requirements’ consists of information about system properties, constraints and process requirements. In other words, this part will be technical perspective of the project requirements.   
+Requierements part is divided two main parts. The part of ‘Functional requirements’ covers behavior of system and services the system provides. Basically, there will be topics includes applications  features for users. There are four subtopics in this part: User Requirements, Event Requirements, Group Requirements and System Requirements. The part of ‘Non-Functional requirements’ consists of information about system properties, constraints and process requirements. In other words, this part will be technical perspective of the project requirements.   
 
 ![](http://agafonovslava.com/image.axd?picture=%2F2013%2F11%2Frequirements.jpg)
 
