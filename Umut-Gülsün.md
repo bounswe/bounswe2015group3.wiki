@@ -1,5 +1,3 @@
-#summary Umut Gülsün's profile
-
 #Introduction 
 
 I am a computer engineering student at Boğaziçi University.
