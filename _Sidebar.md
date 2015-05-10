@@ -11,6 +11,7 @@
   * [Test Cases](Test Cases)
   * [Project Plan](https://github.com/bounswe/bounswe2015group3/blob/master/docs/ProjectPlanning.pdf)
   * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
+  * [Mathematical Operations Doxygen](Mathematical Operations Doxygen)
 
 **Research**
   * [Crowdsourcing Applications](Crowdsourcing Applications)
