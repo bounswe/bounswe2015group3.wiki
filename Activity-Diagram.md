@@ -1,4 +1,6 @@
-![Main Acitivity](https://www.dropbox.com/s/buy5lbal4r2q5b9/mainActivitiy.png?dl=0)
+### 1- Main Acitivity Diagram 
+
+![](http://i.imgur.com/ZPnpL1G.png)
 ### 2- Guest Registers to the System
 
 ![](http://i.imgur.com/yFjZWnR.png?1)
