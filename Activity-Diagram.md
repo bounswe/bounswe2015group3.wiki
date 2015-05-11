@@ -1,9 +1,9 @@
 
-1- Register to the System
+1- Guest Registers to the System
 
 ![](http://i.imgur.com/yFjZWnR.png?1)
 
-2- Create an Event with Event Media and Invite Friends
+2- User Creates an Event with Event Media and Invites Friends
 
 ![](http://i.imgur.com/2DykIYo.png)
 
