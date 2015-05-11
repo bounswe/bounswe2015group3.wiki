@@ -1,16 +1,18 @@
+### 1- Main Acitivity Diagram
 
-### 1- Guest Registers to the System
+![](https://www.dropbox.com/s/buy5lbal4r2q5b9/mainActivitiy.png?dl=0)
+### 2- Guest Registers to the System
 
 ![](http://i.imgur.com/yFjZWnR.png?1)
 
-### 2- User Creates an Event with Event Media and Invites Friends
+### 3- User Creates an Event with Event Media and Invites Friends
 
 ![](http://i.imgur.com/2DykIYo.png)
 
-### 3- Search
+### 4- Search
 
 ![](http://i.imgur.com/Lcm7jIs.png?1)
 
-### 4- User Creates a Group with Group Media and Invites Members
+### 5- User Creates a Group with Group Media and Invites Members
 
 ![](http://i.imgur.com/xCpfdGC.jpg)
