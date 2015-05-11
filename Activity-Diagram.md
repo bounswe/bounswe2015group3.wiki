@@ -3,7 +3,7 @@
 
 ![](http://i.imgur.com/yFjZWnR.png?1)
 
-2- Create an Event
+2- Create an Event with Event Media and Invite Friends
 
 ![](http://i.imgur.com/2DykIYo.png)
 
