@@ -9,6 +9,7 @@
   * [Sequence Diagrams](Sequence Diagrams)
   * [Class Diagram](Class Diagram)
   * [Test Cases](Test Cases)
+  * [Activity Diagram](Activity Diagram)
   * [Project Plan](https://github.com/bounswe/bounswe2015group3/blob/master/docs/ProjectPlanning.pdf)
   * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
   * [Mathematical Operations Doxygen](Mathematical Operations Doxygen)
