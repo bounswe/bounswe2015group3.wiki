@@ -1,8 +1,12 @@
 
-1- Post in a group page or an event page
+1- Register to the System
 
-![](http://i.imgur.com/UDV5BT0.jpg)
+![](http://i.imgur.com/yFjZWnR.png?1)
 
 2- Create an Event
 
 ![](http://i.imgur.com/2DykIYo.png)
+
+3- Search
+
+![](http://i.imgur.com/Lcm7jIs.png?1)
