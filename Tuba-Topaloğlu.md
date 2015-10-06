@@ -13,3 +13,4 @@ Hi, I'm a CmpE student at Boğaziçi University.
 #Contact
 
 tuba.topaloglu@boun.edu.tr
+tuba.topaloglu.dn@gmail.com
