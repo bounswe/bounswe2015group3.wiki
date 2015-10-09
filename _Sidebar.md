@@ -29,6 +29,7 @@
   * [Meeting5](Meeting5)
   * [Customer Meeting3](Customer Meeting3)
   * [Meeting6](Meeting6)
+  * [Meeting7](Meeting7)
 
 **Members**
   * [Umut Afacan](Umut Afacan)
