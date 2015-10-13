@@ -1,6 +1,6 @@
 Date: 13.10.2015
-Location: ETA A2
-Time: 15:00-16:00
+Location: Study
+Time: 17:00-19:00
 
 ###Participants:
 
