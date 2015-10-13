@@ -17,6 +17,11 @@ Time: 15:00-16:00
 
 ##Details
 
- * Requirements will be updated
+ * Requirements are discussed
  * The date of first milestone was decided (November 3rd)
  * The importance of recomendation and sementic tagging was talked.
+
+##Actions
+
+ * Requirements will be updated
+ * Project plan will be updated
