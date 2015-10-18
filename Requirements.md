@@ -72,6 +72,8 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
       * 1.4.3.3 The system shall provide quick and accurate searching function to users to find the closest topics which user want to see by using tags of contents.
       * 1.4.3.4 The system shall bring on results in case of a search, not only by word matching, but also considering the contextual meaning of the query.
       * 1.4.3.5 The system shall relate the cases and make recommendations through cases by  bringing on contextually and semantically related cases as recommendations.
+      * 1.4.3.6 The system shouldd provide to individuals be able to construct relationship among between semantic tags by using related symbols.
+
    * _**1.4.4 Notifications**_
       * 1.4.4.1 System should be able to send e-mail to users who followed topics or events about changes. 
       * 1.4.4.2 System should be able to send remote push notifications to Android Users about changes about interested contents.
