@@ -74,8 +74,10 @@ Requierements part is divided two main parts. The part of ‘Functional requirem
       * 1.4.3.5 The system shall relate the cases and make recommendations through cases by  bringing on contextually and semantically related cases as recommendations.
       * 1.4.3.6 The system should provide to individuals be able to construct relationship among between semantic tags.
    * _**1.4.4 Recomendation**_
-      * The system should give recommendation which is about related events,topics etc. to user.
-
+      * 1.4.4.1 The system should give recommendation which is about related events,topics etc. to user.
+      * 1.4.4.2 These recommendations should be created according to Semantic Tagging system.
+      * 1.4.4.3 Recommendations should be showed to user in a high user-experience way
+      * 1.4.4.4 User should be able to interact with the recommendations easiliy and quickly.
 
    * _**1.4.5 Notifications**_
       * 1.4.5.1 System should be able to send e-mail to users who followed topics or events about changes. 
