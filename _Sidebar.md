@@ -4,7 +4,7 @@
   * [User Stories](User Stories)
   * [Scenarios](Scenarios)
   * [Use Cases](Use Cases)
-  * [Web Mockup](Web Mockup) (!NEW)
+  * [Web Mockup](Web Mockup) (NEW!)
   * [Mobile Mockup](Mobile Mockup)
   * [Sequence Diagrams](Sequence Diagrams)
   * [Class Diagram](Class Diagram)
