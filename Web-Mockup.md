@@ -1,6 +1,6 @@
 # 1)  
   Sign In Page
-![](http://imgur.com/a/8kRPU.png)
+![](http://imgur.com/gfYWtjC)
 
 # 2)  
   Search Results Page
