@@ -27,4 +27,4 @@ Time: 17:00-19:00
  * Introduction page of the system will be added for user who are member.
  * Mockups will be revised.
  * Presentation for the first milestone will be prepared until 02.11.2015 23:59.
- * What we have done until 03.11.2015 will tested before presentation.
+ * What we have done until 03.11.2015 will be tested before presentation.
