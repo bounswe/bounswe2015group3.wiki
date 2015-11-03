@@ -1,5 +1,5 @@
-Date: 27.10.2015
-Location: Eta A5
+Date: 03.11.2015
+Location: Eta A2
 Time: 17:00-19:00
 
 ###Participants:
