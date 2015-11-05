@@ -14,7 +14,7 @@
 ![](http://s29.postimg.org/kzyk9p1hj/image.png)
 
 ### 6)  Create Event
-![](http://s28.postimg.org/qhcjutfd9/image.png)
+![](http://s16.postimg.org/vjtoxej2t/image.png)
 
 ### 7)  Update Event
 ![](http://s28.postimg.org/qhcjutfd9/image.png)
