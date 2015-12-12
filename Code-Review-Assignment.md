@@ -1,4 +1,6 @@
 **Code Review URLs:**
-* [Naqibullah Danishjo](https://github.com/bounswe/bounswe2015group3/wiki/Naqibullah%20DANISHJO) reviewed [Bünyamin İnce](https://github.com/bounswe/bounswe2015group3/wiki/B%C3%BCnyamin%20%C4%B0nce) 's commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/228)
+* [Naqibullah Danishjo](https://github.com/bounswe/bounswe2015group3/wiki/Naqibullah%20DANISHJO) reviewed [Bünyamin İnce](https://github.com/bounswe/bounswe2015group3/wiki/B%C3%BCnyamin%20%C4%B0nce)'s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/228)
 
-* [Bünyamin İnce](https://github.com/bounswe/bounswe2015group3/wiki/B%C3%BCnyamin%20%C4%B0nce) reviewed [Naqibullah Danishjo](https://github.com/bounswe/bounswe2015group3/wiki/Naqibullah%20DANISHJO) 's commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/237)
+* [Bünyamin İnce](https://github.com/bounswe/bounswe2015group3/wiki/B%C3%BCnyamin%20%C4%B0nce) reviewed [Naqibullah Danishjo](https://github.com/bounswe/bounswe2015group3/wiki/Naqibullah%20DANISHJO)'s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/237)
+
+* [Tuba Topaloğlu](https://github.com/bounswe/bounswe2015group3/wiki/Tuba%20Topalo%C4%9Flu) reviewed [Burak Yılmaz](https://github.com/bounswe/bounswe2015group3/wiki/Burak%20Y%C4%B1lmaz)'s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/239)
