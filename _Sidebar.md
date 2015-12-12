@@ -4,7 +4,7 @@
   * [User Stories](User Stories)
   * [Scenarios](Scenarios)
   * [Use Cases](Use Cases)
-  * [Web Mockup](Web Mockup) (NEW!)
+  * [Web Mockup](Web Mockup) 
   * [Mobile Mockup](Mobile Mockup)
   * [Sequence Diagrams](Sequence Diagrams)
   * [Class Diagram](Class Diagram)
@@ -13,7 +13,7 @@
   * [Project Plan](https://github.com/bounswe/bounswe2015group3/blob/master/docs/NewProjectPlan.pdf)
   * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
   * [Mathematical Operations Doxygen](Mathematical Operations Doxygen)
-  * [Code Review Assignment - NEW !!](code-review-assignment)
+  * [Code Review Assignment](code-review-assignment) (NEW!)
 
 **Research**
   * [Crowdsourcing Applications](Crowdsourcing Applications)
