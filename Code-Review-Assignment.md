@@ -6,3 +6,6 @@
 * [Tuba Topaloğlu](https://github.com/bounswe/bounswe2015group3/wiki/Tuba%20Topalo%C4%9Flu) reviewed [Burak Yılmaz](https://github.com/bounswe/bounswe2015group3/wiki/Burak%20Y%C4%B1lmaz)'s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/239)
 
 * [Burak Yılmaz](https://github.com/bounswe/bounswe2015group3/wiki/Burak%20Y%C4%B1lmaz) reviewed [Tuba Topaloğlu](https://github.com/bounswe/bounswe2015group3/wiki/Tuba%20Topalo%C4%9Flu)' s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/238)
+
+
+* [Abdurrahman Can Kurtan](https://github.com/bounswe/bounswe2015group3/wiki/Abdurrahman%20Can%20Kurtan) reviewed [Umut Afacan](https://github.com/bounswe/bounswe2015group3/wiki/Umut%20Afacan)' s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/232)
