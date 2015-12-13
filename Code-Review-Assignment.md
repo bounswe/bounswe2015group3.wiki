@@ -11,4 +11,4 @@
 * [Abdurrahman Can Kurtan](https://github.com/bounswe/bounswe2015group3/wiki/Abdurrahman%20Can%20Kurtan) reviewed [Umut Afacan](https://github.com/bounswe/bounswe2015group3/wiki/Umut%20Afacan)' s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/232)
 
 
- * [Umut Afacan](https://github.com/bounswe/bounswe2015group3/wiki/Umut%20Afacan) reviewed [Abdurrahman Can Kurtan](https://github.com/bounswe/bounswe2015group3/wiki/Abdurrahman%20Can%20Kurtan)' s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/230)
+* [Umut Afacan](https://github.com/bounswe/bounswe2015group3/wiki/Umut%20Afacan) reviewed [Abdurrahman Can Kurtan](https://github.com/bounswe/bounswe2015group3/wiki/Abdurrahman%20Can%20Kurtan)' s commit: [Review](https://github.com/bounswe/bounswe2015group3/issues/230)
