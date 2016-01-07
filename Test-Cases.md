@@ -7,8 +7,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a user can register to the system <br>
 <b>Test Designed By:</b> Burak Yılmaz <br>
 <b>Test Design Date:</b> 28/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A <br>
+<b>Test Executed By:</b> Burak Yılmaz <br>
+<b>Test Execution Date:</b> 3/1/2016<br>
 <b>Pre-conditions:</b>
 <ul><li>Guest shall have a valid e-mail address and username which is not registered before.</li></ul>
 
@@ -29,8 +29,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a registered member can login to the system. <br>
 <b>Test Designed By:</b> Burak Yılmaz <br>
 <b>Test Design Date:</b> 28/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A <br>
+<b>Test Executed By:</b> Burak Yılmaz <br>
+<b>Test Execution Date:</b> 3/1/2016 <br>
 <b>Pre-conditions:</b>
 <ul><li>Member shall has an active account for this platform.</li></ul>
 
@@ -48,8 +48,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if basic search works correctly <br>
 <b>Test Designed By:</b> Burak Yılmaz <br>
 <b>Test Design Date:</b> 28/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> <br>
+<b>Test Executed By:</b> Hamdi Erkut <br>
+<b>Test Execution Date:</b> 4/1/2016 <br>
 <b>Pre-conditions:</b>
 <ul><li>There should be at least one group and event in the system.<br>
 </li><li>There should be an active member using the application.</li></ul>
@@ -64,7 +64,7 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Test Priority:</b> High <br>
 <b>Module Name:</b>  Changing Profile <br>
 <b>Test Title:</b> Change Password <br>
-<b>Description:</b> Purpose is to check if a user can change his/her password. <br>
+<b>Description:</b> Purpose is to check if a user can change his/her password from mobile device <br>
 <b>Test Designed By:</b> Ahmet Enes BAYRAKTAR <br>
 <b>Test Design Date:</b> 29/03/15 <br>
 <b>Test Executed By:</b> N/A <br>
@@ -133,8 +133,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a user can create an event. <br>
 <b>Test Designed By:</b> Ahmet Enes BAYRAKTAR <br>
 <b>Test Design Date:</b> 29/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A  <br>
+<b>Test Executed By:</b> Göksu Öztürk(not a team member) <br>
+<b>Test Execution Date:</b> 4/1/2016  <br>
 <b>Pre-conditions:</b>
 <ul><li>Member shall have a registered account.<br>
 </li><li>Member shall log in to the application.</li></ul>
@@ -154,8 +154,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a user can join to an event. <br>
 <b>Test Designed By:</b> Ahmet Enes BAYRAKTAR <br>
 <b>Test Design Date:</b> 29/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A  <br>
+<b>Test Executed By:</b> Göksu Öztürk(not a team member) <br>
+<b>Test Execution Date:</b> 4/1/2016  <br>
 <b>Pre-conditions:</b>
 <ul><li>Member should be logged into the system.<br>
 </li><li>Member should not have been added to that event.</li></ul>
@@ -174,8 +174,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a user can post to an event. <br>
 <b>Test Designed By:</b> Ahmet Enes BAYRAKTAR <br>
 <b>Test Design Date:</b> 29/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A  <br>
+<b>Test Executed By:</b> Tekan Gündoğan(Not a team member) <br>
+<b>Test Execution Date:</b> 5/1/2016 <br>
 <b>Pre-conditions:</b>
 <ul><li>Member should be logged into the system.<br>
 </li><li>Member should have already joined an event.</li></ul>
@@ -194,8 +194,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b>  The purpose is to create a group according to member’s decisions. <br>
 <b>Test Designed By:</b> Umut Gülsün <br>
 <b>Test Design Date:</b> 29.03.2015 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A  <br>
+<b>Test Executed By:</b> İrem Ulutaş <br>
+<b>Test Execution Date:</b> 4/1/2016  <br>
 <b>Pre-conditions:</b>
 <ul><li>Member shall have a registered account.<br>
 </li><li>Member shall log in to the application.</li></ul>
@@ -214,8 +214,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b>  The purpose is to update information of a group page  <br>
 <b>Test Designed By:</b> Umut Gülsün <br>
 <b>Test Design Date:</b> 29.03.2015 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A  <br>
+<b>Test Executed By:</b> Burak Yılmaz <br>
+<b>Test Execution Date:</b> 4/1/2016 <br>
 <b>Pre-conditions:</b>
 <ul><li>Member shall log in to the application.<br>
 </li><li>Member shall be admin of the group.</li></ul>
@@ -234,8 +234,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> The purpose is leaving from a group <br>
 <b>Test Designed By:</b> Abdurrahman Can Kurtan <br>
 <b>Test Design Date:</b>  29/03/2015 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A  <br>
+<b>Test Executed By:</b> Onur Torna  <br>
+<b>Test Execution Date:</b> 4/1/2016 <br>
 <b>Pre-conditions:</b>
 <ul><li>User shall be logged in to the system.<br>
 </li><li>User shall be a member of the group.</li></ul>
