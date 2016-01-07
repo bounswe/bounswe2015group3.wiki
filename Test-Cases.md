@@ -75,13 +75,10 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Member will choose “update your profile” option on the his/her profile page. </td><td> URL , click button  </td><td> His/her profile page shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member will choose “change password” option. </td><td> click button </td><td> Change password page shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td> Member shall write the password to the ”old password” textbox. </td><td> password = 'asdsdYIu2'  </td><td> Member shall fill the blanks correctly. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td> System will check if written password is correct or not . </td><td>  </td><td> Warning message is displayed if is password is not correct. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>5 </td><td> Member shall write the new password to the “new password” textbox. </td><td> password = 'Ilove352' </td><td> Member shall fill the blanks correctly. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>6 </td><td> System will check if written password is strong enough. </td><td>  </td><td> Warning message is displayed if password is not strong enough. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>7 </td><td> Member shall click the button “Save Changes”. </td><td> submit button  </td><td> Password change is successful page is displayed. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Member will push “lock icon” option on the his/her profile page. </td><td> URL , click button  </td><td> Text area is going to be shown </td><td>text area is displayed</td><td>SUCCESS</td><td>N/A</td></tr>
+<tr><td>2 </td><td> Member shall write the password to the ”new password” textbox. </td><td> password = 'asdsdYIu2'  </td><td> Member shall fill the blanks correctly. </td><td>filled form for new password</td><td>SUCCESS</td><td>N/A</td></tr>
+<tr><td>3 </td><td> System will check if written password is strong enough. </td><td>  </td><td> Warning message is displayed if password is not strong enough. </td><td>password is changed</td><td>FAIL</td><td>no validation system for passwords</td></tr>
+<tr><td>4 </td><td> Member shall click the button “Save Changes”. </td><td> submit button  </td><td> Password change is successful page is displayed. </td><td>profile page is shown</td><td>SUCCEES</td><td>N/A</td></tr></tbody></table>
 
 <h3>Test Case ID: TC_5</h3>
 <b>Test Priority:</b> Medium <br>
