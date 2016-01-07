@@ -48,7 +48,7 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if basic search works correctly <br>
 <b>Test Designed By:</b> Burak Yılmaz <br>
 <b>Test Design Date:</b> 28/03/15 <br>
-<b>Test Executed By:</b> Hamdi Erkut <br>
+<b>Test Executed By:</b> Hamdi Erkut(not a team member) <br>
 <b>Test Execution Date:</b> 4/1/2016 <br>
 <b>Pre-conditions:</b>
 <ul><li>There should be at least one group and event in the system.<br>
@@ -90,17 +90,17 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a user can update his/her profile page. <br>
 <b>Test Designed By:</b> Ahmet Enes BAYRAKTAR <br>
 <b>Test Design Date:</b> 29/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> <br>
+<b>Test Executed By:</b> Tekant Gündoğan(not a team member) <br>
+<b>Test Execution Date:</b> 06/01/2016<br>
 <b>Pre-conditions:</b>
 <ul><li>Member shall be logged in.</li></ul>
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
 <tr><td>1 </td><td> Member will choose “update your profile” option on the his/her profile page. </td><td> URL , click button  </td><td> His/her profile page shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member will make any changes on his/her profile </td><td> role = 'Assistant'  </td><td> The changes will be submitted to the system. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td> System checks whether there is invalid changes and inform the member. </td><td> warningMessage = 'You can't change your role until you become an Assistant'  </td><td> Warning message is displayed if changes are not valid. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td> Member shall click “save changes” button. </td><td> submit button </td><td> The profile page will be updated. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>2 </td><td> Member will make any changes on his/her profile </td><td> role = 'Assistant'  </td><td> The changes will be submitted to the system. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
+<tr><td>3 </td><td> System checks whether there is invalid changes and inform the member. </td><td> warningMessage = 'You can't change your role until you become an Assistant'  </td><td> Warning message is displayed if changes are not valid. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
+<tr><td>4 </td><td> Member shall click “save changes” button. </td><td> submit button </td><td> The profile page will be updated. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr></tbody></table>
 
 <hr />
 
@@ -111,18 +111,18 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a user can change his/her privacy settings <br>
 <b>Test Designed By:</b> Ahmet Enes BAYRAKTAR <br>
 <b>Test Design Date:</b> 29/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> N/A  <br>
+<b>Test Executed By:</b> Hamdi Erkut(not a team member) <br>
+<b>Test Execution Date:</b> 5/1/2016  <br>
 <b>Pre-conditions:</b>
 <ul><li>Member shall be logged in</li></ul>
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Member will choose “update your profile” option on the his/her profile page. </td><td> URL , click button  </td><td> His/her profile page shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member will choose “privacy settings” option. </td><td> selection option  </td><td> Privacy settings page shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td> Member will make any changes on these settings. </td><td> Visibility of profile page = 'Only registered users' </td><td> The changes will bu submitted to the system. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td> System checks whether there is invalid changes and inform the member. </td><td> warningMessage = 'Successfully updated'  </td><td> Warning message is displayed if changes are not valid. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>5 </td><td> Member shall click “save changes” button. </td><td> submit button  </td><td> The privacy settings will be updated. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Member will choose “update your profile” option on the his/her profile page. </td><td> URL , click button  </td><td> His/her profile page shows up. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
+<tr><td>2 </td><td> Member will choose “privacy settings” option. </td><td> selection option  </td><td> Privacy settings page shows up. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
+<tr><td>3 </td><td> Member will make any changes on these settings. </td><td> Visibility of profile page = 'Only registered users' </td><td> The changes will bu submitted to the system. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
+<tr><td>4 </td><td> System checks whether there is invalid changes and inform the member. </td><td> warningMessage = 'Successfully updated'  </td><td> Warning message is displayed if changes are not valid. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
+<tr><td>5 </td><td> Member shall click “save changes” button. </td><td> submit button  </td><td> The privacy settings will be updated. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr></tbody></table>
 
 <hr />
 
@@ -174,7 +174,7 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a user can post to an event. <br>
 <b>Test Designed By:</b> Ahmet Enes BAYRAKTAR <br>
 <b>Test Design Date:</b> 29/03/15 <br>
-<b>Test Executed By:</b> Tekan Gündoğan(Not a team member) <br>
+<b>Test Executed By:</b> Tekant Gündoğan(Not a team member) <br>
 <b>Test Execution Date:</b> 5/1/2016 <br>
 <b>Pre-conditions:</b>
 <ul><li>Member should be logged into the system.<br>
@@ -194,7 +194,7 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b>  The purpose is to create a group according to member’s decisions. <br>
 <b>Test Designed By:</b> Umut Gülsün <br>
 <b>Test Design Date:</b> 29.03.2015 <br>
-<b>Test Executed By:</b> İrem Ulutaş <br>
+<b>Test Executed By:</b> İrem Ulutaş(not a team member) <br>
 <b>Test Execution Date:</b> 4/1/2016  <br>
 <b>Pre-conditions:</b>
 <ul><li>Member shall have a registered account.<br>
