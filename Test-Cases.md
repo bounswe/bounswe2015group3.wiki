@@ -14,10 +14,10 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Guest goes to main page or uses application and click on sign up button </td><td> URL of the main page , click button </td><td> Registration form with empty fields shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Guest writes e-mail address which are not registered before.But he or she leaves a requiered field empty </td><td> e-mail = 'ahmet.senturk@boun.edu.tr' </td><td> Warning message is displayed to warn the user to fill the empty fields </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td> Guest fills password field according to rules of password. </td><td> password = 'asdsdYIu2'  </td><td> After checking correction of all these fields, confirmation e-mail is sent. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>4 </td><td> Guest checks the mail box </td><td>  </td><td> Confirmation mail is received </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>1 </td><td> Guest goes to main page or uses application and click on sign up button </td><td> URL of the main page , click button </td><td> Registration form with empty fields shows up. </td><td>direction to registration page</td><td>SUCCEED</td><td>N/A</td></tr>
+<tr><td>2 </td><td> Guest writes e-mail address which are not registered before.But he or she leaves a requiered field empty </td><td> e-mail = 'ahmet.senturk@boun.edu.tr' </td><td> Warning message is displayed to warn the user to fill the empty fields </td><td>direction to login page</td><td>FAIL</td><td>N/A</td></tr>
+<tr><td>3 </td><td> Guest fills password field according to rules of password. </td><td> password = 'asdsdYIu2'  </td><td> After checking correction of all these fields, confirmation e-mail is sent. </td><td>direction to login page </td><td>FAIL</td><td>there is no e-mail system in the web application know</td></tr>
+<tr><td>4 </td><td> Guest checks the mail box </td><td>  </td><td> Confirmation mail is received </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
 <tr><td>5 </td><td> Guest enters to the system by the confirmation link. </td><td>  </td><td> Login is successful. Profile page is dispalyed. Guest becomes a member of the application. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
 
 <hr />
@@ -36,8 +36,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Guest goes to main page or uses application, enters wrong e-mail address or password and click on login button </td><td> URL, submit button, e-mail = 'ahmet.senturkk@boun.edu.tr', password = 'asdsdYIu2' , submit button   </td><td> Warning message is displayed to warn the user about incorrect e-mail address or password. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Guest enters correct e-mail address or password and click on login button </td><td> e-mail = 'ahmet.senturk@boun.edu.tr',password = 'asdsdYIu2' , submit button </td><td> Login is successful. Profile page is dispalyed. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Guest goes to main page or uses application, enters wrong e-mail address or password and click on login button </td><td> URL, submit button, e-mail = 'ahmet.senturkk@boun.edu.tr', password = 'asdsdYIu2' , submit button   </td><td> Warning message is displayed to warn the user about incorrect e-mail address or password. </td><td>direction to again login page </td><td>SUCCEED</td><td>it doesn't warn wrong e-mail entered</td></tr>
+<tr><td>2 </td><td> Guest enters correct e-mail address or password and click on login button </td><td> e-mail = 'ahmet.senturk@boun.edu.tr',password = 'asdsdYIu2' , submit button </td><td> Login is successful. Profile page is dispalyed. </td><td>direction to main page</td><td>SUCCEED</td><td>the application direct user to  main page instead of profile page</td></tr></tbody></table>
 
 <hr />
 
