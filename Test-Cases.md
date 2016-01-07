@@ -94,7 +94,7 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Member will choose “update your profile” option on the his/her profile page. </td><td> URL , click button  </td><td> His/her profile page shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>1 </td><td> Member will choose “update your profile” option on the his/her profile page. </td><td> URL , click button  </td><td> His/her profile page shows up. </td><td>N/A</td><td>FAIL</td><td>there is not a profile update functionility in the web </td></tr>
 <tr><td>2 </td><td> Member will make any changes on his/her profile </td><td> role = 'Assistant'  </td><td> The changes will be submitted to the system. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
 <tr><td>3 </td><td> System checks whether there is invalid changes and inform the member. </td><td> warningMessage = 'You can't change your role until you become an Assistant'  </td><td> Warning message is displayed if changes are not valid. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
 <tr><td>4 </td><td> Member shall click “save changes” button. </td><td> submit button </td><td> The profile page will be updated. </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr></tbody></table>
