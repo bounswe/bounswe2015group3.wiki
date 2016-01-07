@@ -67,8 +67,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <b>Description:</b> Purpose is to check if a user can change his/her password from mobile device <br>
 <b>Test Designed By:</b> Ahmet Enes BAYRAKTAR <br>
 <b>Test Design Date:</b> 29/03/15 <br>
-<b>Test Executed By:</b> N/A <br>
-<b>Test Execution Date:</b> <br>
+<b>Test Executed By:</b> Burak Yılmaz <br>
+<b>Test Execution Date:</b> 5/1/2016 <br>
 <b>Pre-conditions:</b>
 <ul><li>Member shall has an active account and valid email password.<br>
 </li><li>Member shall log in to the application.</li></ul>
