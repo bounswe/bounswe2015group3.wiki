@@ -17,8 +17,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 <tr><td>1 </td><td> Guest goes to main page or uses application and click on sign up button </td><td> URL of the main page , click button </td><td> Registration form with empty fields shows up. </td><td>direction to registration page</td><td>SUCCEED</td><td>N/A</td></tr>
 <tr><td>2 </td><td> Guest writes e-mail address which are not registered before.But he or she leaves a requiered field empty </td><td> e-mail = 'ahmet.senturk@boun.edu.tr' </td><td> Warning message is displayed to warn the user to fill the empty fields </td><td>direction to login page</td><td>FAIL</td><td>N/A</td></tr>
 <tr><td>3 </td><td> Guest fills password field according to rules of password. </td><td> password = 'asdsdYIu2'  </td><td> After checking correction of all these fields, confirmation e-mail is sent. </td><td>direction to login page </td><td>FAIL</td><td>there is no e-mail system in the web application know</td></tr>
-<tr><td>4 </td><td> Guest checks the mail box </td><td>  </td><td> Confirmation mail is received </td><td>N/A</td><td>FAIL</td><td>N/A</td></tr>
-<tr><td>5 </td><td> Guest enters to the system by the confirmation link. </td><td>  </td><td> Login is successful. Profile page is dispalyed. Guest becomes a member of the application. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>4 </td><td> Guest checks the mail box </td><td>  </td><td> Confirmation mail is received </td><td>N/A</td><td>FAIL</td><td>there is n</td></tr>
+<tr><td>5 </td><td> Guest enters to the system by the confirmation link. </td><td>  </td><td> Login is successful. Profile page is dispalyed. Guest becomes a member of the application. </td><td>N/A</td><td>SUCCEED</td><td>visitor is registered to the system</td></tr></tbody></table>
 
 <hr />
 
