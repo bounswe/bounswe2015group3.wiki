@@ -18,6 +18,7 @@
   * [Fast Tests](https://docs.google.com/spreadsheets/d/1MuL1JvkrfT-O3FytS-9B-_YlDw329hlqUyShOl4-VpI/edit?usp=sharing)
   * [System Manual](https://docs.google.com/document/d/1yq_N7J7QjOZUbewO21HweRmayYBBnV39R9dUNP0k35Y/edit?usp=sharing)( NEW )
   * [User Manual](https://docs.google.com/document/d/155bM4y8EidWuql5A1XHdKQSn8EAzLAFGn_WPD2--aEY/edit?usp=sharing)( NEW)
+  * [FinalMilestone Presentation](https://www.dropbox.com/s/v7reo441kmzyzr2/cmpesocialLife_group3_finalprensentation.pptx?dl=0)( NEW)
 
 **Research**
   * [Crowdsourcing Applications](Crowdsourcing Applications)
