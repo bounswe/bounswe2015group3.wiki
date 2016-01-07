@@ -56,7 +56,7 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> User enters a keyword in the search box and clicks the search button  </td><td> keyword='basketball' , submit button </td><td> Events and groups related to the given keyword 'basketball' are displayed according to the their relation with semantic tagging </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> User enters a keyword in the search box and clicks the search button  </td><td> keyword='basketball' , submit button </td><td> Events and groups related to the given keyword 'basketball' are displayed according to the their relation with semantic tagging </td><td>list of events,groups and users are listed with exact match</td><td>FAIL</td><td>results are found according to basic word matching</td></tr></tbody></table>
 
 <hr />
 
@@ -141,9 +141,9 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Member shall click on the create event button. </td><td> URL , click button </td><td> Create an event page shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member shall fill event creation page appropriatly. </td><td> topic = 'CmpE 352 sınavı' , date = '30/03/15' , isPeriodic = 'No' , period = 'null' , participants = 'Burak Yilmaz, Cem Özen' , tagList = 'sınav, CmpE 352' , content = 'Arkadaşlar yardımınız lazım sınav için ' </td><td> Warning message is displayed if the entries are not valid. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td> Member shall submit his/her event. </td><td> submit button  </td><td> Event will be displayed in the event list. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Member shall click on the create event button. </td><td> URL , click button </td><td> Create an event page shows up. </td><td>direction to events page</td><td>SUCCEED</td><td>N/A</td></tr>
+<tr><td>2 </td><td> Member shall fill event creation page appropriatly. </td><td> topic = 'CmpE 352 sınavı' , date = '30/03/15' , isPeriodic = 'No' , period = 'null' , participants = 'Burak Yilmaz, Cem Özen' , tagList = 'sınav, CmpE 352' , content = 'Arkadaşlar yardımınız lazım sınav için ' </td><td> Warning message is displayed if the entries are not valid. </td><td>filled form</td><td>SUCCEED</td><td>N/A</td></tr>
+<tr><td>3 </td><td> Member shall submit his/her event. </td><td> submit button  </td><td> Event will be displayed in the event list. </td><td>created event is added to the events list</td><td>SUCCEED</td><td>N/A</td></tr></tbody></table>
 
 <hr />
 
@@ -162,8 +162,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Member sees or searches for an event and chooses it. </td><td> URL , keyword = 'parti' , submit button </td><td> Search results is displayed. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member involves in that event by clicking join button. </td><td> selection option  </td><td> Member will be added to the event. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Member sees or searches for an event and chooses it. </td><td> URL , keyword = 'parti' , submit button </td><td> Search results is displayed. </td><td>events, groups or users related with 'parti' is listed</td><td>SUCCEED</td><td>N/A</td></tr>
+<tr><td>2 </td><td> Member involves in that event by clicking join button. </td><td> selection option  </td><td> Member will be added to the event. </td><td>user is joined to the event</td><td>SUCCEED</td><td>N/A</td></tr></tbody></table>
 
 <hr />
 
@@ -181,9 +181,9 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 </li><li>Member should have already joined an event.</li></ul>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Member goes to the event page. </td><td> URL </td><td> The page of the event shows up. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member writes a comment or attaches files. </td><td> topic = 'CmpE 352 sınavı' date = '29/03/15' content = 'Hallederiz, sesli study de bekliyoruz'  </td><td> Member prepares his/her comment. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>3 </td><td> Member clicks the post button. </td><td> submit button </td><td> Post will be posted in the event page. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Member goes to the event page. </td><td> URL </td><td> The page of the event shows up. </td><td>the event page is showed</td><td>SUCCEED</td><td>N/A</td></tr>
+<tr><td>2 </td><td> Member writes a comment or attaches files. </td><td> topic = 'CmpE 352 sınavı' date = '29/03/15' content = 'Hallederiz, sesli study de bekliyoruz'  </td><td> Member prepares his/her comment. </td><td>filled form is displayed</td><td>SUCCEED</td><td>N/A</td></tr>
+<tr><td>3 </td><td> Member clicks the post button. </td><td> submit button </td><td> Post will be posted in the event page. </td><td>post is added and showed under of the event</td><td>SUCCEED</td><td>N/A</td></tr></tbody></table>
 
 <hr />
 
@@ -202,8 +202,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Member clicks the “create a group” button on his/her profile page.  </td><td> click button   </td><td> New window pops up with form. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member fills the form and hits create. </td><td> name = 'Hackers' , memberList = 'Ahmet Şenturk , Burak Yilmaz , Bünyamin Ince' , submit button </td><td> New group is created.  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Member clicks the “create a group” button on his/her profile page.  </td><td> click button   </td><td> New window pops up with form. </td><td>form page of the groups is displayed </td><td>SUCCEED</td><td>create group button is in the home page</td></tr>
+<tr><td>2 </td><td> Member fills the form and hits create. </td><td> name = 'Hackers' , memberList = 'Ahmet Şenturk , Burak Yilmaz , Bünyamin Ince' , submit button </td><td> New group is created.  </td><td>Group is added</td><td>SUCCEED</td><td>N/A</td></tr></tbody></table>
 
 <hr />
 
@@ -222,8 +222,8 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Admin of the group shall click the button “update information” of the group page.   </td><td> URL , click button  </td><td> New window pops up with form. </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member fills the form and hits save. </td><td> name =   'Brave Hackers' , submit button  </td><td> Group info is updated.  </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Admin of the group shall click the button “update information” of the group page.   </td><td> URL , click button  </td><td> New window pops up with form. </td><td>filled bu editable form is displayed</td><td>SUCCEED</td><td>N/A</td></tr>
+<tr><td>2 </td><td> Member fills the form and hits save. </td><td> name =   'Brave Hackers' , submit button  </td><td> Group info is updated.  </td><td>info of the group is updated </td><td>SUCCEED</td><td>N/A</td></tr></tbody></table>
 
 <hr />
 
@@ -241,7 +241,7 @@ You can see test cases in excel form from [here](https://docs.google.com/spreads
 </li><li>User shall be a member of the group.</li></ul>
 
 <table><thead><th> <b>Steps</b> </th><th> <b>Test Steps</b> </th><th> <b>Test Data</b> </th><th> <b>Expected Result</b> </th><th> <b>Actual Result</b> </th><th> <b>Status (Pass/Fail)</b> </th><th> <b>Notes</b> </th></thead><tbody>
-<tr><td>1 </td><td> Member goes to the group page </td><td> URL </td><td> The page of the group shows up </td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td>2 </td><td> Member clicks to leave group button </td><td> leave button </td><td> User should be left from the group </td><td>N/A</td><td>N/A</td><td>N/A</td></tr></tbody></table>
+<tr><td>1 </td><td> Member goes to the group page </td><td> URL </td><td> The page of the group shows up </td><td>group page is displayed</td><td>SUCCEED</td><td>N/A</td></tr>
+<tr><td>2 </td><td> Member clicks to leave group button </td><td> leave button </td><td> User should be left from the group </td><td>page is updated </td><td>SUCCEED</td><td>N/A</td></tr></tbody></table>
 
 <hr />
